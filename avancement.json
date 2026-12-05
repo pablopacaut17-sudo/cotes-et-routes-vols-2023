@@ -1,12 +1,12 @@
 {
  "annee": 2023,
- "jours_faits": 85,
- "jours_a_faire": 233,
+ "jours_faits": 89,
+ "jours_a_faire": 229,
  "jours_abandonnes": [
   "2023-03-10"
  ],
  "jours_sans_publication": 46,
- "taille_mo": 140.0,
- "dernier": "2023-05-12",
- "maj": "2026-12-05 10:49"
+ "taille_mo": 147.6,
+ "dernier": "2023-05-16",
+ "maj": "2026-12-05 10:52"
 }
