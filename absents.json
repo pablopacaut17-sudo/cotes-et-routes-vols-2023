@@ -1,1 +1,18 @@
-{}
+{
+ "2023-03-04": {
+  "essais": 1,
+  "raison": "téléchargement ou calcul en échec"
+ },
+ "2023-03-05": {
+  "essais": 1,
+  "raison": "téléchargement ou calcul en échec"
+ },
+ "2023-03-06": {
+  "essais": 1,
+  "raison": "téléchargement ou calcul en échec"
+ },
+ "2023-03-07": {
+  "essais": 1,
+  "raison": "téléchargement ou calcul en échec"
+ }
+}
