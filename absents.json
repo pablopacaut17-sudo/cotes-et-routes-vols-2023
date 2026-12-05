@@ -2,9 +2,5 @@
  "2023-03-10": {
   "essais": 3,
   "raison": "trop peu de vols (0, habituel 65403)"
- },
- "2023-09-01": {
-  "essais": 1,
-  "raison": "téléchargement ou calcul en échec"
  }
 }
